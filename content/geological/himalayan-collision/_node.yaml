@@ -1,0 +1,22 @@
+id: himalayan-collision
+title: "The Himalayan Collision"
+start: -50000000
+end: -10000
+parent: null
+era: geological
+citations:
+  - key: wiki-himalayas
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Himalayas
+  - key: wiki-geology-himalayas
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Geology_of_the_Himalaya
+  - key: wiki-indo-gangetic-plain
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Indo-Gangetic_Plain
+  - key: wiki-indian-monsoon
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Monsoon_of_South_Asia
+  - key: wiki-tibetan-plateau
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Tibetan_Plateau

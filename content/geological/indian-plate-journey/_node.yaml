@@ -1,0 +1,19 @@
+id: indian-plate-journey
+title: "The Northward Journey"
+start: -175000000
+end: -50000000
+parent: null
+era: geological
+citations:
+  - key: wiki-indian-plate
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Indian_plate
+  - key: wiki-gondwana
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Gondwana
+  - key: wiki-tethys-ocean
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Tethys_Ocean
+  - key: wiki-deccan-traps
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Deccan_Traps

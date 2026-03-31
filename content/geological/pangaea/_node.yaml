@@ -1,0 +1,13 @@
+id: pangaea
+title: "Pangaea: The Supercontinent"
+start: -335000000
+end: -175000000
+parent: null
+era: geological
+citations:
+  - key: wiki-pangaea
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Pangaea
+  - key: wiki-gondwana
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Gondwana

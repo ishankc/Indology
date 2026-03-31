@@ -1,0 +1,58 @@
+id: british-east-india-company
+title: "The East India Company"
+start: 1757
+end: 1857
+parent: null
+era: colonial
+citations:
+  - key: wiki-plassey
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Battle_of_Plassey
+  - key: wiki-eic
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/East_India_Company
+  - key: wiki-permanent-settlement
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Permanent_Settlement
+  - key: wiki-deindustrialization
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Deindustrialization_of_India
+  - key: wiki-robert-clive
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Robert_Clive
+  - key: wiki-dual-government
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Dual_government_of_Bengal
+  - key: wiki-bengal-famine-1770
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Great_Bengal_famine_of_1770
+  - key: wiki-regulating-act
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Regulating_Act_of_1773
+  - key: wiki-pitts-india-act
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Pitt%27s_India_Act
+  - key: wiki-subsidiary-alliance
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Subsidiary_alliance
+  - key: wiki-doctrine-of-lapse
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Doctrine_of_lapse
+  - key: wiki-cornwallis
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Charles_Cornwallis
+  - key: wiki-anglo-mysore-wars
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Anglo-Mysore_Wars
+  - key: wiki-anglo-maratha-wars
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Anglo-Maratha_Wars
+  - key: wiki-anglo-sikh-wars
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Anglo-Sikh_Wars
+  - key: wiki-charter-act-1813
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/East_India_Company_Act_1813
+  - key: wiki-charter-act-1833
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Government_of_India_Act_1833

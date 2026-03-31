@@ -1,0 +1,16 @@
+title: Indology
+description: Interactive timeline of the Indian subcontinent
+timeline:
+  start: -335e6
+  end: 1947
+time_scale:
+  - range: [-335e6, -10000]
+    weight: 0.10
+  - range: [-10000, 1500]
+    weight: 0.40
+  - range: [1500, 1947]
+    weight: 0.50
+era_colors:
+  geological: "#f0ebe3"
+  ancient: "#f5f0e8"
+  colonial: "#eef1f5"

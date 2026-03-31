@@ -1,0 +1,46 @@
+id: revolt-of-1857
+title: "The Revolt of 1857"
+start: 1857
+end: 1858
+parent: null
+era: colonial
+citations:
+  - key: wiki-revolt-1857
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Indian_Rebellion_of_1857
+  - key: wiki-mangal-pandey
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Mangal_Pandey
+  - key: wiki-rani-lakshmibai
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Rani_of_Jhansi
+  - key: wiki-tantia-tope
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Tantia_Tope
+  - key: wiki-bahadur-shah-zafar
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Bahadur_Shah_Zafar
+  - key: wiki-enfield-rifle
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Pattern_1853_Enfield
+  - key: wiki-doctrine-of-lapse
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Doctrine_of_lapse
+  - key: wiki-siege-of-delhi
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Siege_of_Delhi
+  - key: wiki-siege-of-lucknow
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Siege_of_Lucknow
+  - key: wiki-kanpur-massacre
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Siege_of_Cawnpore
+  - key: wiki-govt-india-act-1858
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Government_of_India_Act_1858
+  - key: wiki-begum-hazrat-mahal
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Begum_Hazrat_Mahal
+  - key: wiki-nana-sahib
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Nana_Sahib

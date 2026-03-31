@@ -1,0 +1,58 @@
+id: british-raj
+title: "The British Raj"
+start: 1858
+end: 1919
+parent: null
+era: colonial
+citations:
+  - key: wiki-british-raj
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/British_Raj
+  - key: wiki-govt-india-act-1858
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Government_of_India_Act_1858
+  - key: wiki-indian-railways
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Indian_Railways
+  - key: wiki-inc
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Indian_National_Congress
+  - key: wiki-bengal-famine-1770
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Great_Bengal_famine_of_1770
+  - key: wiki-famines-india
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Famine_in_India
+  - key: wiki-ilbert-bill
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Ilbert_Bill
+  - key: wiki-partition-bengal-1905
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Partition_of_Bengal_(1905)
+  - key: wiki-swadeshi
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Swadeshi_movement
+  - key: wiki-morley-minto
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Indian_Councils_Act_1909
+  - key: wiki-queens-proclamation
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Queen_Victoria%27s_Proclamation
+  - key: wiki-durbar-1877
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Delhi_Durbar_(1877)
+  - key: wiki-dadabhai-naoroji
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Dadabhai_Naoroji
+  - key: wiki-drain-of-wealth
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Drain_of_wealth
+  - key: wiki-indian-famine-1876
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Great_Famine_of_1876%E2%80%931878
+  - key: wiki-indian-famine-1899
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Indian_famine_of_1899%E2%80%931900
+  - key: wiki-rowlatt-act
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Rowlatt_Act

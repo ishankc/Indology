@@ -1,0 +1,55 @@
+id: partition-and-independence
+title: "Partition and Independence"
+start: 1942
+end: 1947
+parent: null
+era: colonial
+citations:
+  - key: wiki-quit-india
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Quit_India_movement
+  - key: wiki-bengal-famine-1943
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Bengal_famine_of_1943
+  - key: wiki-ina
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Indian_National_Army
+  - key: wiki-ina-trials
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Indian_National_Army_trials
+  - key: wiki-cabinet-mission
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Cabinet_Mission_to_India
+  - key: wiki-direct-action-day
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Direct_Action_Day
+  - key: wiki-mountbatten-plan
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Mountbatten_Plan
+  - key: wiki-partition
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Partition_of_India
+  - key: wiki-indian-independence-act
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Indian_Independence_Act_1947
+  - key: wiki-radcliffe-line
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Radcliffe_Line
+  - key: wiki-jinnah
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Muhammad_Ali_Jinnah
+  - key: wiki-lahore-resolution
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Lahore_Resolution
+  - key: wiki-cripps-mission
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Cripps_Mission
+  - key: wiki-rms-mutiny
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Royal_Indian_Navy_mutiny
+  - key: wiki-nehru
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Jawaharlal_Nehru
+  - key: wiki-partition-violence
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Partition_of_India#Violence

@@ -1,0 +1,31 @@
+id: gupta-empire
+title: "The Gupta Empire"
+start: 320
+end: 550
+parent: null
+era: ancient
+citations:
+  - key: wiki-gupta-empire
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Gupta_Empire
+  - key: wiki-aryabhata
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Aryabhata
+  - key: wiki-kalidasa
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Kalidasa
+  - key: wiki-nalanda
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Nalanda
+  - key: wiki-indian-numerals
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Indian_numerals
+  - key: wiki-chandragupta-i
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Chandragupta_I
+  - key: wiki-samudragupta
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Samudragupta
+  - key: wiki-gupta-art
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Gupta_art

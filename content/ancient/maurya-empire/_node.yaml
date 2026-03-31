@@ -1,0 +1,28 @@
+id: maurya-empire
+title: "The Maurya Empire"
+start: -322
+end: -185
+parent: null
+era: ancient
+citations:
+  - key: wiki-maurya-empire
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Maurya_Empire
+  - key: wiki-chandragupta-maurya
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Chandragupta_Maurya
+  - key: wiki-ashoka
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Ashoka
+  - key: wiki-edicts-of-ashoka
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Edicts_of_Ashoka
+  - key: wiki-arthashastra
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Arthashastra
+  - key: wiki-chanakya
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Chanakya
+  - key: wiki-pataliputra
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Pataliputra

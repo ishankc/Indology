@@ -1,0 +1,31 @@
+id: delhi-sultanate
+title: "The Delhi Sultanate"
+start: 1206
+end: 1526
+parent: null
+era: ancient
+citations:
+  - key: wiki-delhi-sultanate
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Delhi_Sultanate
+  - key: wiki-qutub-minar
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Qutub_Minar
+  - key: wiki-alauddin-khilji
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Alauddin_Khalji
+  - key: wiki-timur
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Timur
+  - key: wiki-slave-dynasty
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Mamluk_dynasty_(Delhi)
+  - key: wiki-tughlaq-dynasty
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Tughlaq_dynasty
+  - key: wiki-ibn-battuta
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Ibn_Battuta
+  - key: wiki-amir-khusrau
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Amir_Khusrau

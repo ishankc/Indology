@@ -1,0 +1,31 @@
+id: mughal-empire
+title: "The Mughal Empire"
+start: 1526
+end: 1757
+parent: null
+era: ancient
+citations:
+  - key: wiki-mughal-empire
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Mughal_Empire
+  - key: wiki-babur
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Babur
+  - key: wiki-akbar
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Akbar
+  - key: wiki-taj-mahal
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Taj_Mahal
+  - key: wiki-aurangzeb
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Aurangzeb
+  - key: wiki-battle-of-plassey
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Battle_of_Plassey
+  - key: wiki-din-i-ilahi
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Din-i_Ilahi
+  - key: wiki-mansabdari
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Mansabdari_system

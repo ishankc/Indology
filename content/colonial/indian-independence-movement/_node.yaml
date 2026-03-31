@@ -1,0 +1,58 @@
+id: indian-independence-movement
+title: "The Indian Independence Movement"
+start: 1919
+end: 1942
+parent: null
+era: colonial
+citations:
+  - key: wiki-jallianwala-bagh
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Jallianwala_Bagh_massacre
+  - key: wiki-non-cooperation
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Non-cooperation_movement
+  - key: wiki-khilafat
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Khilafat_movement
+  - key: wiki-chauri-chaura
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Chauri_Chaura_incident
+  - key: wiki-salt-march
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Salt_March
+  - key: wiki-gandhi
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Mahatma_Gandhi
+  - key: wiki-quit-india
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Quit_India_movement
+  - key: wiki-simon-commission
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Simon_Commission
+  - key: wiki-purna-swaraj
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Purna_Swaraj
+  - key: wiki-rtt-1930
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/First_Round_Table_Conference
+  - key: wiki-gandhi-irwin-pact
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Gandhi%E2%80%93Irwin_Pact
+  - key: wiki-goi-act-1935
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Government_of_India_Act_1935
+  - key: wiki-reginald-dyer
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Reginald_Dyer
+  - key: wiki-civil-disobedience
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Civil_disobedience_movement
+  - key: wiki-bhagat-singh
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Bhagat_Singh
+  - key: wiki-subhas-chandra-bose
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Subhas_Chandra_Bose
+  - key: wiki-1937-elections
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Indian_provincial_elections,_1937
