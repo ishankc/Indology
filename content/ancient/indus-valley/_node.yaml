@@ -1,0 +1,25 @@
+id: indus-valley
+title: "The Indus Valley Civilisation"
+start: -3300
+end: -1300
+parent: null
+era: ancient
+citations:
+  - key: wiki-ivc
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Indus_Valley_Civilisation
+  - key: wiki-harappa
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Harappa
+  - key: wiki-mohenjo-daro
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Mohenjo-daro
+  - key: wiki-indus-script
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Indus_script
+  - key: wiki-great-bath
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Great_Bath
+  - key: wiki-lothal
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Lothal

@@ -1,0 +1,28 @@
+id: vedic-period
+title: "The Vedic Period"
+start: -1500
+end: -500
+parent: null
+era: ancient
+citations:
+  - key: wiki-vedic-period
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Vedic_period
+  - key: wiki-rigveda
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Rigveda
+  - key: wiki-indo-aryan-migration
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Indo-Aryan_migrations
+  - key: wiki-varna
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Varna_(Hinduism)
+  - key: wiki-upanishads
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Upanishads
+  - key: wiki-mahajanapadas
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Mahajanapadas
+  - key: wiki-kuru-kingdom
+    type: wikipedia
+    url: https://en.wikipedia.org/wiki/Kuru_(kingdom)
